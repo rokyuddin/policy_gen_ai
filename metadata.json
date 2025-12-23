@@ -1,0 +1,5 @@
+{
+  "name": "PolicyGen AI",
+  "description": "An AI-powered tool to generate legally structured, country-specific privacy policies for websites and SaaS products.",
+  "requestFramePermissions": []
+}
